@@ -1,4 +1,8 @@
 [core]
-    remote = local
+    remote = supabase
 ['remote "local"']
     url = ../../dvc_storage
+['remote "supabase"']
+    url = s3://immoscore
+    endpointurl = https://aixchjcgkzvzxockeytq.storage.supabase.co/storage/v1/s3
+    region = eu-west-1
